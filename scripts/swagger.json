@@ -2,7 +2,7 @@
   "swagger": "2.0",
   "info": {
     "title": "Kubernetes",
-    "version": "v1.13.4"
+    "version": "v1.13.5"
   },
   "paths": {
     "/api/": {
@@ -71330,6 +71330,13 @@
             "uniqueItems": true,
             "in": "query",
             "type": "string",
+            "description": "A selector to restrict the list of returned objects by their fields. Defaults to everything.",
+            "name": "fieldSelector"
+          },
+          {
+            "uniqueItems": true,
+            "in": "query",
+            "type": "string",
             "description": "A selector to restrict the list of returned objects by their labels. Defaults to everything.",
             "name": "labelSelector"
           },
@@ -71452,6 +71459,13 @@
         ],
         "description": "list or watch cluster scoped custom objects",
         "parameters": [
+          {
+            "uniqueItems": true,
+            "in": "query",
+            "type": "string",
+            "description": "A selector to restrict the list of returned objects by their fields. Defaults to everything.",
+            "name": "fieldSelector"
+          },
           {
             "uniqueItems": true,
             "in": "query",
@@ -87557,7 +87571,7 @@
           "type": "string"
         },
         "enableServiceLinks": {
-          "description": "EnableServiceLinks indicates whether information about services should be injected into pod's environment variables, matching the syntax of Docker links.",
+          "description": "EnableServiceLinks indicates whether information about services should be injected into pod's environment variables, matching the syntax of Docker links. Optional: Defaults to true.",
           "type": "boolean"
         },
         "hostAliases": {
