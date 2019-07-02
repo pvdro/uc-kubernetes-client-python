@@ -18362,7 +18362,7 @@
   },
   "info": {
     "title": "Kubernetes",
-    "version": "v1.14.1"
+    "version": "v1.14.4"
   },
   "paths": {
     "/api/": {
@@ -95539,6 +95539,7 @@
           "custom_objects"
         ],
         "consumes": [
+          "application/json-patch+json",
           "application/merge-patch+json"
         ],
         "operationId": "patchClusterCustomObjectStatus"
@@ -95678,6 +95679,7 @@
           "custom_objects"
         ],
         "consumes": [
+          "application/json-patch+json",
           "application/merge-patch+json"
         ],
         "operationId": "patchNamespacedCustomObject"
@@ -95890,6 +95892,7 @@
           "custom_objects"
         ],
         "consumes": [
+          "application/json-patch+json",
           "application/merge-patch+json"
         ],
         "operationId": "patchNamespacedCustomObjectScale"
@@ -96045,6 +96048,7 @@
           "custom_objects"
         ],
         "consumes": [
+          "application/json-patch+json",
           "application/merge-patch+json"
         ],
         "operationId": "patchClusterCustomObjectScale"
@@ -96184,6 +96188,7 @@
           "custom_objects"
         ],
         "consumes": [
+          "application/json-patch+json",
           "application/merge-patch+json"
         ],
         "operationId": "patchClusterCustomObject"
@@ -96389,6 +96394,7 @@
           "custom_objects"
         ],
         "consumes": [
+          "application/json-patch+json",
           "application/merge-patch+json"
         ],
         "operationId": "patchNamespacedCustomObjectStatus"
