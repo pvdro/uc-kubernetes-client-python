@@ -23,3 +23,4 @@ from . import watch
 from . import stream
 from . import utils
 from . import leaderelection
+from . import informer
